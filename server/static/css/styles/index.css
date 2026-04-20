@@ -1,0 +1,32 @@
+
+@import url(../reset.css);
+@import url(../global.css);
+@import url(../components/header.css);
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #2c3e50;
+  color: white;
+}
+
+body.main_page {
+    background-image: url("../../../public/img/background.jpg");
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+button {
+  padding: 15px;
+  font-size: 20px;
+}
+
+main {
+  padding: 64px;
+  background-color: rgba(0, 0, 0, 0.7);
+}
